@@ -1,0 +1,49 @@
+{
+  "report_title": "Oto Yedek Parca Rakip Fiyat & Stok Analizi (Canli Demo)",
+  "currency": "TRY",
+  "query": "bosch",
+  "your_store_name": "Ornek Yedek Parca Magazaniz",
+  "max_items_per_store": 12,
+  "stores": [
+    {
+      "name": "YedekParcaBudur",
+      "platform": "ticimax",
+      "search_url": "https://www.yedekparcabudur.com/Arama?1&kelime={query}",
+      "base_url": "https://www.yedekparcabudur.com"
+    },
+    {
+      "name": "GeneralOpel",
+      "platform": "ideasoft",
+      "search_url": "https://www.generalopel.com/arama/{query}",
+      "base_url": "https://www.generalopel.com"
+    },
+    {
+      "name": "OtoYedekMarket",
+      "platform": "ideasoft",
+      "search_url": "https://www.otoyedekmarket.com/arama/{query}",
+      "base_url": "https://www.otoyedekmarket.com"
+    },
+    {
+      "name": "WorldPart",
+      "platform": "opencart",
+      "search_url": "https://www.worldpart.com.tr/index.php?route=product/search&search={query}",
+      "base_url": "https://www.worldpart.com.tr",
+      "selectors": {
+        "card": ".product-layout, .product-thumb, .product-grid-item",
+        "title": ".name a, h4 a, .caption a[href]",
+        "price": ".price-new, p.price"
+      }
+    },
+    {
+      "name": "ParcaYildizi",
+      "platform": "custom",
+      "search_url": "https://www.parcayildizi.com.tr/arama/?q={query}",
+      "base_url": "https://www.parcayildizi.com.tr",
+      "selectors": {
+        "card": ".product-card, .product-card-title-bar",
+        "title": ".product-title, .product-name, a[title], h3, h4, a[href]",
+        "price": ".product-price:not(.deleted), .product-price"
+      }
+    }
+  ]
+}
