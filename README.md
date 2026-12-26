@@ -38,4 +38,5 @@ python rakip_fiyat_demo.py --config oto_yedek_parca_config.json --out-prefix oto
 Need a custom **1-click Windows `.exe` price tracker**, **weekly automated competitor Excel report**, or **Shopify/WooCommerce catalog extractor** tailored to your store?
 
 - **Live Interactive Demo:** https://pfcls.github.io/ecommerce-price-tracker/
+- **Contact:** mhmetemin5412@gmail.com
 - **Repository:** https://github.com/PfcLS/ecommerce-price-tracker
